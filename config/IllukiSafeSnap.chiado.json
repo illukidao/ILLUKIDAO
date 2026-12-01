@@ -1,0 +1,11 @@
+{
+  "safeSnap": {
+    "module": "Zodiac Reality Module candidate; no deployment address configured",
+    "chainId": 10200,
+    "challengePeriodSeconds": 259200,
+    "challengeBond": "UNSET_BY_POLICY",
+    "cooldownSeconds": 86400,
+    "execution": "exact approved calldata only",
+    "enabled": false
+  }
+}

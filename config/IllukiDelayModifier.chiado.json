@@ -1,0 +1,9 @@
+{
+  "delayModifier": {
+    "chainId": 10200,
+    "minimumDelaySeconds": 259200,
+    "maximumDelaySeconds": 604800,
+    "enabled": false,
+    "note": "Candidate 3-7 day timelock; no module address or live configuration is set."
+  }
+}

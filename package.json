@@ -1,0 +1,28 @@
+{
+  "name": "illuki-dao-scaffold",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testnet-only membership and stewardship accountability scaffold for ILLUKI DAO",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "lint": "prettier --check 'contracts/**/*.sol' 'scripts/**/*.ts' 'test/**/*.ts' 'hardhat.config.ts'",
+    "format": "prettier --write 'contracts/**/*.sol' 'scripts/**/*.ts' 'test/**/*.ts' 'hardhat.config.ts'",
+    "deploy:membership:dry-run": "hardhat run scripts/deploy/deploy-membership.ts --network chiado -- --dry-run",
+    "deploy:membership": "hardhat run scripts/deploy/deploy-membership.ts --network chiado",
+    "deploy:modules": "hardhat run scripts/deploy/deploy-modules.ts --network chiado",
+    "verify:chiado": "hardhat run scripts/verify/verify-contracts.ts --network chiado"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "@types/mocha": "10.0.10",
+    "@types/node": "22.15.30",
+    "dotenv": "16.5.0",
+    "hardhat": "2.26.3",
+    "prettier": "3.5.3",
+    "prettier-plugin-solidity": "2.1.0",
+    "ts-node": "10.9.2",
+    "typescript": "5.8.3"
+  },
+  "dependencies": { "@openzeppelin/contracts": "5.4.0" }
+}
