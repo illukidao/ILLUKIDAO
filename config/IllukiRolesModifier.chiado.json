@@ -1,0 +1,11 @@
+{
+  "rolesModifier": {
+    "chainId": 10200,
+    "guardianCanSpend": false,
+    "defaultPolicy": "deny",
+    "arbitraryCall": false,
+    "delegateCall": false,
+    "enabled": false,
+    "note": "Create a function-level allowlist only after Safe and Zodiac version review."
+  }
+}
