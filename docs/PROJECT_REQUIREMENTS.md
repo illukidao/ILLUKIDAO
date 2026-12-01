@@ -14,7 +14,7 @@ The initial project outcome is a reviewed, internally consistent design and a sa
 
 ## 2. Problem statement
 
-A governance blueprint can describe compelling principles and structures without specifying how participants will know what to do, how decisions can be verified, how power is constrained, or how the design will be tested. The project needs requirements that connect its vision to observable outcomes and expose unresolved decisions before implementation.
+A governance blueprint can describe compelling principles and structures without specifying how participants can know what to do, how decisions can be verified, how power is constrained, or how the design will be tested. The project needs requirements that connect its vision to observable outcomes and expose unresolved decisions before implementation.
 
 The design must also avoid mistaking repository activity, informal polling, proposed role structures, or a successful simulation for legitimate authority or operational readiness.
 
