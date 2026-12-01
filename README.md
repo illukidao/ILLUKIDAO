@@ -10,6 +10,9 @@ This repository is named for the GitHub account `illukidao`, so it also serves a
 
 - [Constitution and operating blueprint](ILLUKIDAO.md) — purpose, principles, governance layers, proposal lifecycle, treasury controls, security, and phased launch gates.
 - [Operating model](docs/OPERATING_MODEL.md) — distinguishes design, pilot, ratification, and verified operation.
+- [Ultimate constitutional framework](docs/ULTIMATE_CONSTITUTIONAL_FRAMEWORK.md) — proposed hierarchy, amendment classes, bill lifecycle, and special-consideration safeguards.
+- [Bill template](docs/BILL_TEMPLATE.md) — draft structure for ordinary policy or implementing bills.
+- [Special considerations register](docs/SPECIAL_CONSIDERATIONS_REGISTER.md) — elevated privacy, security, finance, accessibility, conflict, constitutional, and participant-safety review.
 - [Non-financial governance pilot runbook](docs/NON_FINANCIAL_PILOT_RUNBOOK.md) — bounded, reversible procedures for testing the governance system without funds or real authority.
 - [Pilot authorization template](docs/NON_FINANCIAL_PILOT_AUTHORIZATION_TEMPLATE.md) — required structure for a proposed pilot; copying it does not authorize a pilot.
 - [Open decisions register](docs/OPEN_DECISIONS.md) — unresolved founding questions; items remain unresolved unless an independently verifiable decision record says otherwise.
@@ -18,6 +21,10 @@ This repository is named for the GitHub account `illukidao`, so it also serves a
 - Draft policies: [membership](docs/MEMBERSHIP_POLICY_DRAFT.md), [conflicts and conduct](docs/CONFLICTS_AND_CONDUCT_DRAFT.md), [privacy and data handling](docs/PRIVACY_DATA_HANDLING_DRAFT.md), and [security incident response](docs/SECURITY_INCIDENT_RESPONSE_DRAFT.md).
 - [Circle charter template](docs/CIRCLE_CHARTER_TEMPLATE.md) for designing bounded, reviewable working groups.
 - [Contributing guide](CONTRIBUTING.md) explains how to propose changes without misrepresenting their authority.
+
+## Framework status
+
+The constitutional framework, bill template, and special-considerations register are draft design materials. They do not amend the constitution, create binding rules, establish a ratification process, or grant authority to any role or body.
 
 ## Ground rules
 
