@@ -1,0 +1,36 @@
+name: Documentation or policy change
+ description: Suggest a documentation, policy-draft, or process improvement.
+ title: "[Docs]: "
+ labels: ["documentation", "needs-triage"]
+ body:
+  - type: markdown
+    attributes:
+      value: |
+        A documentation change does not ratify policy or create operational authority. Do not submit confidential or sensitive personal information.
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Identify the file/section and describe the desired outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why is this needed?
+    validations:
+      required: true
+  - type: textarea
+    id: impacts
+    attributes:
+      label: Impact, risks, and review needs
+      description: Note affected groups, privacy/accessibility, legal/security review, and any unresolved questions.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or related decisions
+      description: Link public evidence and decision records. Do not imply approval without a record.
+    validations:
+      required: false

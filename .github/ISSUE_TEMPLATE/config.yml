@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the operating model first
+    url: https://github.com/illukidao/ILLUKIDAO/blob/main/docs/OPERATING_MODEL.md
+    about: Understand status boundaries, authority, launch sequencing, and stop conditions.
+  - name: Do not report sensitive security issues publicly
+    url: https://github.com/illukidao/ILLUKIDAO/blob/main/docs/SECURITY_INCIDENT_RESPONSE_DRAFT.md
+    about: This repository is not an active incident channel. Do not post secrets or exploit details; use a privately verified maintainer contact if one is published.

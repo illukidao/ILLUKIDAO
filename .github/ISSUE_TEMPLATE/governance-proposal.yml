@@ -1,0 +1,72 @@
+name: Governance proposal
+ description: Propose a governance decision or request feedback. Submission is not approval.
+ title: "[Proposal]: "
+ labels: ["governance", "needs-triage"]
+ body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Do not include personal data, private contact details, secrets, wallet credentials, recovery material, or sensitive security information. An issue is not a binding vote or authorization to spend.
+  - type: input
+    id: status
+    attributes:
+      label: Status
+      description: Draft, under discussion, or proposed. Do not mark approved without an authorized decision record.
+      placeholder: Draft
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Exact decision or feedback requested
+      description: State the question clearly. If this is not yet a decision request, say what input you need.
+    validations:
+      required: true
+  - type: textarea
+    id: class
+    attributes:
+      label: Decision class and authority
+      description: Cite the applicable rule, or state that authority is not yet established.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Context, rationale, and alternatives
+      description: Include the status quo and the option of taking no action.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Affected people, accessibility, and privacy
+      description: Identify impacts and less invasive or more accessible alternatives.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks, conflicts, and review needed
+      description: Include security, legal, financial, conflicts, mitigations, and appeal route as relevant. Keep sensitive details private.
+    validations:
+      required: true
+  - type: textarea
+    id: budget
+    attributes:
+      label: Budget and execution limits
+      description: State amount/currency or none; specify caps and that no transfer is authorized by this issue.
+    validations:
+      required: true
+  - type: textarea
+    id: measures
+    attributes:
+      label: Success measures, sunset, and review date
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Evidence and related records
+      description: Link public, safe-to-share sources. Use the proposal template for a full formal proposal.
+    validations:
+      required: false
