@@ -8,7 +8,7 @@ This is the public GitHub profile README for **ILLUKI DAO** and the canonical do
 
 ## Explore the design
 
-- [DAO governance blueprint](ILLUKIDAO.md)
+- [DAO governance blueprint](../ILLUKIDAO.md)
 - [Operating model and status boundaries](docs/OPERATING_MODEL.md)
 - [Ultimate constitutional framework](docs/ULTIMATE_CONSTITUTIONAL_FRAMEWORK.md)
 - [Bill template](docs/BILL_TEMPLATE.md)
