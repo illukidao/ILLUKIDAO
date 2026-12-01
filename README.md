@@ -7,8 +7,11 @@
 ## Start here
 
 - [Constitution and operating blueprint](ILLUKIDAO.md) — mandate, principles, governance layers, proposal lifecycle, treasury controls, security, and phased launch plan.
+- [Open decisions register](docs/OPEN_DECISIONS.md) — unresolved founding questions that must be answered before ratification or launch.
 - [Launch readiness checklist](docs/LAUNCH_CHECKLIST.md) — evidence and decisions required before each phase can proceed.
 - [Proposal template](docs/PROPOSAL_TEMPLATE.md) — a consistent format for drafting and reviewing decisions.
+- [Decision record template](docs/DECISION_RECORD_TEMPLATE.md) — document outcomes, evidence, dissent, and follow-up.
+- [Contributing guide](CONTRIBUTING.md) — how to propose changes and keep the status of decisions clear.
 
 ## Working principles
 
