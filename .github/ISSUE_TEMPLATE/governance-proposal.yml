@@ -1,8 +1,8 @@
 name: Governance proposal
- description: Propose a governance decision or request feedback. Submission is not approval.
- title: "[Proposal]: "
- labels: ["governance", "needs-triage"]
- body:
+description: Propose a governance decision or request feedback. Submission is not approval.
+title: "[Proposal]: "
+labels: ["governance", "needs-triage"]
+body:
   - type: markdown
     attributes:
       value: |
