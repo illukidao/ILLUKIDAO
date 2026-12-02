@@ -1,50 +1,58 @@
 # Context brief and gap analysis
 
-**Review status:** Repository source documents were read on `docs/project-page-and-profile-links` before implementation. This is a technical context summary, not an endorsement, ratification, legal opinion, or operational status change.
+**Review status:** Repository source documents were audited against the master build prompt on 2026-12-02. This is a technical context summary, not an endorsement, ratification, legal finding, or deployment approval.
 
 ## Existing repository state
 
-The repository is documentation-first and has no contract package, build configuration, deployment scripts, or application code. It already contains a substantial governance blueprint and safeguards:
+The repository is primarily documentation-first and includes a governance blueprint, policy drafts, and a Solidity/Hardhat scaffold.
 
-- `ILLUKIDAO.md` defines the seven mandates, 144 seats in 12 circles, proposed quorums, accountability, Guardian limits, constitutional referendum, proposal lifecycle, treasury controls, privacy, security, and phase gates.
-- `docs/OPERATING_MODEL.md` distinguishes design, pilot, ratified, and operational status and requires separate evidence for each transition.
+- `ILLUKIDAO.md` defines the seven mandates, 144 seats in 12 circles, proposed quorums, accountability, Guardian limits, constitutional referendum, proposal lifecycle, treasury controls, privacy, security, and phased launch gates.
+- `ILLUKI_DAO_MASTER_PROMPT.md` defines the build deliverables, architecture, anti-stall protocol, and phase gates.
+- `docs/OPERATING_MODEL.md` distinguishes design, pilot, ratified, and operational status.
 - `docs/ULTIMATE_CONSTITUTIONAL_FRAMEWORK.md`, `docs/BILL_TEMPLATE.md`, and `docs/SPECIAL_CONSIDERATIONS_REGISTER.md` provide constitutional hierarchy, bill review, and escalation templates.
 - `docs/NON_FINANCIAL_PILOT_RUNBOOK.md` and `docs/NON_FINANCIAL_PILOT_AUTHORIZATION_TEMPLATE.md` describe bounded, non-authorizing simulations and stop conditions.
-- `docs/OPEN_DECISIONS.md` records OD-01 through OD-08 as unresolved. `docs/LAUNCH_CHECKLIST.md` gates progression on independent evidence.
-- `docs/MEMBERSHIP_POLICY_DRAFT.md`, `docs/CONFLICTS_AND_CONDUCT_DRAFT.md`, `docs/PRIVACY_DATA_HANDLING_DRAFT.md`, and `docs/SECURITY_INCIDENT_RESPONSE_DRAFT.md` are explicitly draft policies, not active services.
-- `docs/CIRCLE_CHARTER_TEMPLATE.md`, `docs/PROPOSAL_TEMPLATE.md`, `docs/DECISION_RECORD_TEMPLATE.md`, and `docs/PROPOSALS/` provide process artifacts.
-- `docs/PROJECT_REQUIREMENTS.md`, `docs/PROJECT_REQUIREMENTS_INDEX.md`, and `docs/REQUIREMENTS_TRACEABILITY.md` contain an earlier deliberately tool-neutral requirements baseline.
-- `README.md`, `profile/README.md`, `CONTRIBUTING.md`, `AGENTS.md`, `.github/ISSUE_TEMPLATE/*`, and `.github/PULL_REQUEST_TEMPLATE.md` establish navigation and status/safety rules.
+- `docs/OPEN_DECISIONS.md` records OD-01 through OD-08. `docs/LAUNCH_CHECKLIST.md` gates progression on independent evidence.
+- `docs/MEMBERSHIP_POLICY_DRAFT.md`, `docs/CONFLICTS_AND_CONDUCT_DRAFT.md`, `docs/PRIVACY_DATA_HANDLING_DRAFT.md`, and `docs/SECURITY_INCIDENT_RESPONSE_DRAFT.md` are draft policies, not adopted rules.
+- `contracts/membership/` contains participant, contributor, and steward credential contracts. `contracts/modules/` contains accountability and threshold modules.
+- `test/` contains membership, removal, and threshold tests, but the removal test has a placeholder and compile/runtime issues must be verified in a real toolchain.
+- `config/` contains Chiado and mainnet metadata plus candidate Zodiac/SafeSnap configuration JSON.
+- `README.md`, `CONTRIBUTING.md`, `AGENTS.md`, and `.github/copilot-instructions.md` establish navigation and build safety rules.
 
 ## Gaps against this build specification
 
-1. No executable Solidity contracts, membership interface, test harness, package manifest, lint/build workflows, deployment/verification scripts, or network configuration existed.
-2. No PRD or contributor/partner-facing Getting Started guide existed.
-3. Candidate tooling (Safe, Snapshot, SafeSnap/Reality, Zodiac, Gardens, Blockscout) was described as unevaluated; there were no implementation/configuration boundaries for it.
-4. Node security bonding, privacy-preserving attestation, token purpose, distinct NFT classes, and testnet-only deployment were not compiled into an implementation blueprint.
-5. The repository did not provide acceptance tests for badge expiry, soulbound transfers, removal conditions, or exact 96/120 seat thresholds.
+1. `test/removal-logic.test.ts` contains `await accountability.setTokenForSeat` as a placeholder and calls `registerSeat`, neither of which establishes a valid implementation path.
+2. `StewardAccountability.sol` does not expose a valid public seat-registration implementation matching the removal test. Its `_checkSeat` function depends on `tokenForSeat` being populated.
+3. `scripts/deploy/deploy-membership.ts`, `scripts/deploy/deploy-modules.ts`, and `scripts/verify/verify-contracts.ts` are absent despite `package.json` scripts.
+4. `.github/workflows/test.yml` and `.github/workflows/lint.yml` are absent despite build-summary claims that CI is configured.
+5. No dependency lockfile is present, so `npm ci` cannot currently be used reproducibly.
+6. Candidate Safe, Snapshot, SafeSnap/Reality, Zodiac, Gardens, and Blockscout integrations are documented but not installed or independently verified.
+7. The README does not yet expose the complete master-prompt documentation graph, including PRD, Getting Started, build summary, decisions, and all subsystem documents.
 
 ## Conflicts and authoritative resolution
 
-The architecture in the new `docs/PRD.md` and implementation brief controls this scaffold when it conflicts with earlier candidate language. Most source docs are compatible on status boundaries, privacy, separation of authority, due process, and no deployment-as-proof. Specific tensions to preserve visibly:
+The architecture in `ILLUKI_DAO_MASTER_PROMPT.md` and `docs/PRD.md` controls this scaffold where it conflicts with earlier language.
 
-- `ILLUKIDAO.md` currently allows attendance accommodations and a review before removal when participation falls below 60%; the requested architecture specifies automatic removal triggers. The scaffold records metrics and triggers, while retaining appeal, leave/conflict exclusions, and a finalization window to avoid unsafe silent removal. Policy approval and a tested, fair exception process remain launch gates.
-- Existing Layer 2 language treats six-month inactivity as a possible renewal prompt, while the requested specification says badge expiry after six months of inactivity. The scaffold makes inactivity expiry explicit and records activity on-chain; this is a privacy and gas trade-off for review.
-- Existing Layer 3 language makes the contributor credential time-limited as a possible design; the specification requires a vesting NFT with expiry/revocation. The scaffold implements a non-transferable time-bounded contribution credential; it is not an asset or compensation promise.
-- Existing Guardians can be 7–9 and constitutional procedures have open operational details. The scaffold treats seven as a minimum/configurable council size and does not implement a production voting oracle or governance authority.
-- Earlier `docs/PROJECT_REQUIREMENTS.md` explicitly declines to select blockchain, NFTs, or named tools. This build selects Gnosis Chain and a software scaffold for evaluation only; that earlier PRD is retained as a historic, tool-neutral requirements baseline, not a deployment approval.
-- The requested tool stack cannot safely be represented as already compatible or installed. Integration documents therefore define configuration and verification gates, not live integrations. No Safe, Snapshot, Zodiac, Gardens, Blockscout instance, signing group, or production service is created here.
+- `ILLUKIDAO.md` allows accommodations and review before removal below 60%; the requested architecture specifies objective removal triggers with appeal. The scaffold should remain a due-process test, not an automatic authority.
+- The requested six-month participant inactivity rule is implemented in `ParticipantBadge.sol` as 180 days.
+- Contributor credentials are implemented as revocable, non-transferable history records with expiry rather than monetary vesting.
+- Guardian spending remains prohibited; no Safe or execution module is active.
+- `docs/PROJECT_REQUIREMENTS.md` is retained as a historic baseline. `docs/PRD.md` is the current software-scaffold specification.
+- Named integrations are candidate tools, not evidence of compatibility or deployment.
 
-## Phased work plan / gates
+## Phased work plan / verified gates
 
-- [x] Phase 0 — read source files; record context, gaps, and conflicts here.
-- [x] Phase 1 — author versioned `docs/PRD.md`, decision log, and navigation links.
-- [x] Phase 2 — add `GETTING_STARTED.md` with four audience paths and Chiado-only instructions.
-- [x] Phase 3 — add Solidity membership/accountability scaffold and tests.
-- [x] Phase 4 — add Chiado deployment and verification scripts/configuration; fail closed outside testnet.
-- [x] Phase 5 — link documentation graph and add CI workflows.
-- [ ] Phase 6 — run installed toolchain build, tests, lint, and deployment dry run. This GitHub file-edit environment has no shell/workspace, so local execution evidence cannot honestly be claimed; CI is configured to perform validation on push.
+- [x] Phase 0 — source and repository context reviewed.
+- [x] Phase 1 — PRD and decision context exist.
+- [x] Phase 2 — four audience paths exist in `GETTING_STARTED.md`.
+- [ ] Phase 3 — membership/accountability implementation is incomplete until code, tests, and toolchain validation pass.
+- [ ] Phase 4 — deployment scripts and Chiado dry-run evidence are missing.
+- [ ] Phase 5 — documentation graph and actual CI workflows are incomplete.
+- [ ] Phase 6 — no build, test, lint, dry-run, or independent review evidence exists.
 
 ## Current status
 
-All delivered code and operational integrations are **scaffolded, not deployed**. No real funds, keys, member data, or on-chain authority are used. See `docs/BUILD_SUMMARY.md` and `docs/OPEN_DECISIONS.md` for remaining checks and owners.
+All existing code and operational integrations remain **scaffolded, unvalidated, and undeployed**. No real funds, keys, member data, or on-chain authority are used. See `docs/BUILD_SUMMARY.md` and `docs/OPEN_DECISIONS.md` before any next phase.
+
+## Autonomous audit decision
+
+The existing source scaffold is not to be represented as a passing build. The lower-risk decision is to mark the affected phases incomplete until reproducible commands and evidence exist. This decision is recorded in `docs/DECISIONS.md`.
